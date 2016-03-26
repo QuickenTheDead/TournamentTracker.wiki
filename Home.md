@@ -1,6 +1,6 @@
 Welcome to the TournamentTracker wiki!
 
-Note: Currently only tested on Windows 7. If you received any errors installing the application on any other version of Windows, please create an issue.
+Note: Currently only tested on Windows 7. If you receive any errors installing the application on any other version of Windows, please create an issue.
 
 Apple OSX is currently not supported, but is being investigated.
 
